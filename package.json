@@ -1,5 +1,6 @@
 {
   "name": "campaign-app",
+  "homepage": "https://gfjoseluis.github.io/vos/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,9 +8,12 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "html-to-image": "^1.11.13",
     "lucide-react": "^0.575.0",
     "react": "^19.2.0",
