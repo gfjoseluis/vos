@@ -25,7 +25,7 @@ const fonts = [
 ];
 
 function App() {
-  const [surname, setSurname] = useState('BALDELOMAR');
+  const [surname, setSurname] = useState('SAAVEDRA');
   const [bgColor, setBgColor] = useState('red');
   const [selectedLogo, setSelectedLogo] = useState(Logos[0]);
   const [selectedFont, setSelectedFont] = useState(fonts[0].family);

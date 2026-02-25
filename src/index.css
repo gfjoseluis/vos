@@ -248,7 +248,7 @@ select {
 }
 
 .canvas-surname {
-  font-size: clamp(1.8rem, 10vw, 4.5rem);
+  font-size: clamp(1.8rem, 10vw, 3.5rem);
   font-weight: 900;
   display: block;
   line-height: 0.9;
