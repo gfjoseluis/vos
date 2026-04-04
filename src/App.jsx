@@ -1,13 +1,11 @@
 import React, { useState, useRef } from 'react';
 import { toPng } from 'html-to-image';
-import { Download, Type, Palette, Image as ImageIcon, Check } from 'lucide-react';
+import { Download, Type, Palette, Image as ImageIcon } from 'lucide-react';
 
 import logoFondoBlanco from './assets/logoFondoBlanco.png';
 import logoFondoRojo from './assets/logoFondoRojo.png';
 import logoCorazonRojo from './assets/logoCorazonRojo.png';
 import logoCorazonBlanco from './assets/logoCorazonBlanco.png';
-//import bgFondoBlanco from './assets/bgFondoBlanco.png';
-//import bgFondoRojo from './assets/bgFondoRojo.png';
 
 const Logos = [
   { id: 'logo1', src: logoFondoBlanco, label: 'Plantilla 1' },
@@ -39,7 +37,7 @@ function App() {
       const options = {
         cacheBust: true,
         pixelRatio: 2, // Mejora la calidad para redes sociales
-        backgroundColor: (bgColor === 'red' || bgColor === 'pattern-red') ? '#e60023' : '#ffffff',
+        backgroundColor: bgColor === 'red' ? '#e60023' : '#ffffff',
       };
 
       const dataUrl = await toPng(previewRef.current, options);
@@ -94,22 +92,7 @@ function App() {
                 <div className="color-preview" style={{ background: '#ffffff', border: '1px solid #ccc' }}></div>
                 Blanco
               </div>
-              {/*
-              <div
-                className={`color-option ${bgColor === 'pattern-red' ? 'active' : ''}`}
-                onClick={() => setBgColor('pattern-red')}
-              >
-                <div className="color-preview" style={{ backgroundImage: `url(${bgFondoRojo})`, backgroundSize: 'cover' }}></div>
-                Mosaico Rojo
-              </div>
-              <div
-                className={`color-option ${bgColor === 'pattern-white' ? 'active' : ''}`}
-                onClick={() => setBgColor('pattern-white')}
-              >
-                <div className="color-preview" style={{ backgroundImage: `url(${bgFondoBlanco})`, backgroundSize: 'cover' }}></div>
-                Mosaico Blanco
-              </div>
-              */}
+
             </div>
           </div>
 
